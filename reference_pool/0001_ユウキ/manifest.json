@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "yuuki_official_combo",
+    "face": "normal",
+    "duration": 4.91,
+    "wav_path": "normal_yuuki_official_combo.wav",
+    "prompt_text": "僕の願いが紡ぐ先。ずっと探してた聖水が手に入りそうだったから。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "yuuki_0050_rad_0089",
+    "face": "joy",
+    "duration": 5.58,
+    "wav_path": "joy_yuuki_0050_rad_0089.wav",
+    "prompt_text": "どうしてもあんまりこう逸達できないところもあるんですけどなんかあのアドリブめっちゃ聞かせた。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "yuuki_0052_rad_0198",
+    "face": "anger",
+    "duration": 4.54,
+    "wav_path": "anger_yuuki_0052_rad_0198.wav",
+    "prompt_text": "ゲームなんじゃないのかなと思うのあとね、キャラが可愛いいいやそう間違いない。",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "yuuki_0054_rad_0072",
+    "face": "sad",
+    "duration": 5.12,
+    "wav_path": "sad_yuuki_0054_rad_0072.wav",
+    "prompt_text": "はい、あそこですねバイバイそうです。あれもまあ、あれもちょっとね、あのこう。",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "yuuki_0055_rad_0222",
+    "face": "surprised",
+    "duration": 4.02,
+    "wav_path": "surprised_yuuki_0055_rad_0222.wav",
+    "prompt_text": "エパートでこうまあシーエムに入ったところでこれ。",
+    "prompt_lang": "ja"
+  }
+}
